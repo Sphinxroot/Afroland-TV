@@ -1,0 +1,51 @@
+#EXTM3U
+
+#### By Sphinxroot QC ####
+# https://www.afrolandtv.com/?section=channelssection
+# https://www.google.com/search?q=%22https://www.afrolandtv.com/linear/%22
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/1280x720/altlogofixed.jpg" ,★★★★★★★★★★Afroland TV★★★★★★★★★★
+0.0.0.0
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/altlogofixed_0.jpg" group-title="",AfroLandTV
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=844
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/altlogofixed.jpg" group-title="",AfroLandTV WW
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=15235
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/tsr.jpg" group-title="",The Shade Room
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16481
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/STvmtu6DA02chdZS_dgQkoQlS92FReasbadXqtH2YDA.jpg" group-title="",In The Black Network
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16206
+#EXTINF:-1 tvg-logo="https://img3.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/allhiphop.jpg" group-title="",AllHipHop
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=11877
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/avasnewimage.jpg" group-title="",AVAZ
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=13411
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/tidpix.jpg" group-title="",TidPix-Authentically African
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=11083
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/hiptv.jpg" group-title="",HIPTV
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16993
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/thriller_0.jpg" group-title="",AfroLand - Thriller
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6073
+#EXTINF:-1 tvg-logo="https://img3.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/nolly.jpg" group-title="",AfroLand - Nollywood
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6076
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/comedy_0.jpg" group-title="",AfroLand - Comedy
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6068
+#EXTINF:-1 tvg-logo="https://img3.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/untitled-1.jpg" group-title="",AfroLand - Faith
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6077
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/drama_0.jpg" group-title="",AfroLand - Drama
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6067
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/family_0.jpg" group-title="",AfroLand - Family
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6072
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/romace.jpg" group-title="",AfroLand - Romance
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6074
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/crime_0.jpg" group-title="",AfroLand - Crime
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6070
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/blckex.jpg" group-title="",AfroLand - Black Experience
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6101
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/africabn.jpg" group-title="",AfroLand - African
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6075
+#EXTINF:-1 tvg-logo="https://img3.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/docu.jpg" group-title="",Afroland - Documentary
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6071
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/366x206/featured_0.jpg" group-title="",Afroland - Featured
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6057
+#EXTINF:-1 tvg-logo="https://img2.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/960x540/channel_tile_afrolandtv_update.jpg" group-title="",Afroland - AfroKiddos
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16484
+#EXTINF:-1 tvg-logo="https://img3.static-ottera.com/prod/alt/linear_channel/thumbnails/widescreen/960x540/afroland_top_10_720.jpg" group-title="",Afroland - Top 10
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6098
